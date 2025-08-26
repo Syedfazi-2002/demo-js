@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Twist Bioscience - Workflow & Instant Quote</title>
+<style>
+    body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f7f9;
+    }
+
+    .section {
+        display: flex;
+        justify-content: center;
+        padding: 50px 0;
+    }
+
+    .section.first, .section.third,.section.fourth  {
+        background-image: url(https://www.twistbioscience.com/sites/default/files/2019-05/BG-greydot%402x.png);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .section.second, .section.fifth {
+        background-image: url(https://www.twistbioscience.com/sites/default/files/2019-05/BG-blue%402x.png);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .container {
+        display: flex;
+        gap: 40px;
+        width: 1000px;
+        max-width: 90%;
+    }
+
+    .left-panel {
+        flex: 1;
+        padding-top: 20px;
+    }
+
+    .left-panel h4 { color: #555; margin: 0; font-size: 14px; font-weight: 500; }
+    .left-panel h1 { font-size: 32px; font-weight: 600; margin: 10px 0 30px 0; color: #333; }
+    .left-panel p { font-size: 16px; color: #444; }
+
+    .steps-list, .steps-list-2, .steps-list-5 {
+        list-style-type: disc;
+        padding-left: 20px;
+        margin: 0;
+    }
+
+    .steps-list li, .steps-list-2 li, .steps-list-5 li {
+        margin-bottom: 10px;
+        font-size: 16px;
+        color: #666;
+        padding: 5px 0;
+    }
+
+    .blink-green { color: #1bb76e; font-weight: 600; animation: blinkBullet 0.8s infinite; }
+    @keyframes blinkBullet { 0% { color: #1bb76e; } 50% { color: transparent; } 100% { color: #1bb76e; } }
+
+    .right-panel { flex: 1; display: flex; justify-content: center; align-items: flex-start; }
+    .right-panel img { max-width: 100%; height: auto; border-radius: 12px; }
+    .section.third .right-panel img,
+    .section.fourth .right-panel img,
+    .section.fifth .right-panel img { height: 395px; }
+
+    /* Carousel styles */
+    .carousel-container { display: flex; align-items: center; gap: 20px; }
+    .carousel-inner { width: 450px; height: 280px; overflow: hidden; border-radius: 8px; background: #fff; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+    .slides { display: flex; flex-direction: column; transition: transform 0.5s ease-in-out; }
+    .slide img { width: 100%; height: 280px; object-fit: cover; display: block; }
+
+    .nav-controls { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+    .arrow { background: none; border: none; font-size: 26px; color: #222; cursor: pointer; padding: 5px; transition: transform 0.2s ease, color 0.3s; }
+    .arrow:hover { color: #7c5cfc; transform: scale(1.2); }
+
+    .indicators { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+    .indicator { width: 10px; height: 10px; border: 1px solid #bbb; border-radius: 50%; background: transparent; cursor: pointer; transition: 0.3s; }
+    .indicator.active { background: #1bb76e; border-color: #1bb76e; }
+</style>
+</head>
+<body>
+
+<!-- Step 1 -->
+<div class="section first">
+    <div class="container">
+        <div class="left-panel">
+            <h4>STEP 1 - 2</h4>
+            <h1>Get Synthesis Prediction</h1>
+            <p>Our instant scoring algorithm gives synthesis predictions and indicators when you need to fix your sequences.</p>
+            <ul class="steps-list">
+                <li><a href="#">Upload your sequences in any format</a></li>
+                <li>Get immediate scores</li>
+                <li>See detailed information on issues</li>
+            </ul>
+        </div>
+        <div class="right-panel">
+            <img src="https://www.twistbioscience.com/sites/default/files/styles/original/public/2019-05/Score%203%402x.webp" alt="Instant Quote UI">
+        </div>
+    </div>
+</div>
+
+<!-- Step 3 -->
+<div class="section second">
+    <div class="container">
+        <div class="left-panel">
+            <h4>STEP 3</h4>
+            <h1>Codon Optimization</h1>
+            <p>Use our advanced Codon Optimization Tool to automatically fix your sequences.</p>
+            <ul class="steps-list-2">
+                <li>Quick editing and rescoring</li>
+                <li>Automatic correction with Codon Optimization Tool</li>
+                <li>Easy steps to fix your sequences</li>
+            </ul>
+        </div>
+        <div class="right-panel">
+            <div class="carousel-container">
+                <div class="carousel-inner">
+                    <div class="slides">
+                        <div class="slide"><img src="https://www.twistbioscience.com/sites/default/files/styles/original/public/2019-05/Fix%202%402x.webp"></div>
+                        <div class="slide"><img src="https://www.twistbioscience.com/sites/default/files/styles/original/public/2019-05/Fix%201.1%402x.webp"></div>
+                        <div class="slide"><img src="https://www.twistbioscience.com/sites/default/files/styles/original/public/2019-05/Payment%204%402x.webp"></div>
+                    </div>
+                </div>
+                <div class="nav-controls">
+                    <button class="arrow up">▲</button>
+                    <div class="indicators">
+                        <div class="indicator active"></div>
+                        <div class="indicator"></div>
+                        <div class="indicator"></div>
+                    </div>
+                    <button class="arrow down">▼</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Step 4 -->
+<div class="section fourth">
+    <div class="container">
+        <div class="left-panel">
+            <h4>STEP 4</h4>
+            <h1>Instant Quote and Payment</h1>
+            <p>Automatically generate a quote and checkout in minutes.</p>
+            <ol class="steps-list" style="counter-reset: step-counter;">
+                <li>Choose your shipping address</li>
+                <li>Receive an official quote in 60 seconds</li>
+                <li>Pay with a credit card or PO</li>
+                <li>Confirm your order</li>
+            </ol>
+        </div>
+        <div class="right-panel">
+            <img src="https://www.twistbioscience.com/sites/default/files/styles/original/public/2019-05/Payment%204%402x.webp" alt="Instant Quote and Payment UI">
+        </div>
+    </div>
+</div>
+
+<!-- Step 5 -->
+<div class="section fifth">
+    <div class="container">
+        <div class="left-panel">
+            <h4>STEP 5</h4>
+            <h1>Order Progress and Tracking</h1>
+            <p>You'll know exactly where your sequence is so you can properly schedule your experiments.</p>
+            <ul class="steps-list-5">
+                <li>Track Order Progress</li>
+                <li>Get detailed information on each and every gene</li>
+                <li>Get detailed information on failures</li>
+                <li>Receive important email updates</li>
+            </ul>
+        </div>
+        <div class="right-panel">
+            <div class="carousel-container">
+                <div class="carousel-inner">
+                    <div class="slides">
+                        <div class="slide"><img src="https://www.twistbioscience.com/sites/default/files/styles/original/public/2019-05/Fix%202%402x.webp" width: 100%;
+    height: auto;></div>
+                        <div class="slide"><img src="https://www.twistbioscience.com/sites/default/files/styles/original/public/2019-05/Fix%201.1%402x.webp" width: 100%;
+    height: auto;></div>
+                        <div class="slide"><img src="https://www.twistbioscience.com/sites/default/files/styles/original/public/2019-05/Payment%204%402x.webp" width: 100%;
+    height: auto;></div>
+                        <div class="slide"><img src="https://www.twistbioscience.com/sites/default/files/styles/original/public/2019-05/Fix%202%402x.webp" width: 100%;
+    height: auto;></div>
+                    </div>
+                </div>
+                <div class="nav-controls">
+                    <button class="arrow up">▲</button>
+                    <div class="indicators">
+                        <div class="indicator active"></div>
+                        <div class="indicator"></div>
+                        <div class="indicator"></div>
+                        <div class="indicator"></div>
+                    </div>
+                    <button class="arrow down">▼</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.querySelectorAll('.carousel-container').forEach(container => {
+    const slides = container.querySelector('.slides');
+    const indicators = container.querySelectorAll('.indicator');
+    const up = container.querySelector('.arrow.up');
+    const down = container.querySelector('.arrow.down');
+    const stepsList = container.closest('.section').querySelector('ul');
+
+    let currentIndex = 0;
+
+    function updateCarousel(triggeredByClick = false) {
+        const slideHeight = slides.querySelector('.slide').clientHeight;
+        slides.style.transform = `translateY(-${currentIndex * slideHeight}px)`;
+        indicators.forEach((dot,i)=>dot.classList.toggle('active', i===currentIndex));
+
+        if(stepsList) {
+            stepsList.querySelectorAll('li').forEach(li => li.classList.remove('blink-green'));
+            if(triggeredByClick) stepsList.querySelectorAll('li')[currentIndex]?.classList.add('blink-green');
+        }
+    }
+
+    up.addEventListener('click', () => {
+        currentIndex = (currentIndex===0)?indicators.length-1:currentIndex-1;
+        updateCarousel(true);
+    });
+
+    down.addEventListener('click', () => {
+        currentIndex = (currentIndex===indicators.length-1)?0:currentIndex+1;
+        updateCarousel(true);
+    });
+
+    indicators.forEach((dot,i)=>dot.addEventListener('click', ()=>{ 
+        currentIndex=i; 
+        updateCarousel(true); 
+    }));
+
+    // Initial: static, no blinking
+    updateCarousel(false);
+});
+</script>
+</body>
+</html>
